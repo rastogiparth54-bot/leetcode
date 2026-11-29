@@ -32,13 +32,19 @@
     },
     "3745-maximum-number-of-items-from-sale-ii": {
       "difficulty": "Medium",
-      "solvedAt": "2026-11-28T05:38:40.421Z",
       "lang": "cpp",
+      "solvedAt": "2026-11-28T05:38:40.421Z",
       "title": "Maximum Number of Items From Sale II"
+    },
+    "4487-find-the-mirror-exception": {
+      "difficulty": "Easy",
+      "solvedAt": "2026-11-29T02:57:32.890Z",
+      "lang": "cpp",
+      "title": "Find the Mirror Exception"
     }
   },
-  "solved": 6,
-  "easy": 5,
+  "solved": 7,
+  "easy": 6,
   "medium": 1,
   "hard": 0
 }
