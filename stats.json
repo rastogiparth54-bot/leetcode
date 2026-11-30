@@ -38,13 +38,19 @@
     },
     "4487-find-the-mirror-exception": {
       "difficulty": "Easy",
-      "solvedAt": "2026-11-29T02:57:32.890Z",
       "lang": "cpp",
+      "solvedAt": "2026-11-29T02:57:32.890Z",
       "title": "Find the Mirror Exception"
+    },
+    "1459-apply-discount-every-n-orders": {
+      "difficulty": "Medium",
+      "solvedAt": "2026-11-30T13:54:37.165Z",
+      "lang": "cpp",
+      "title": "Apply Discount Every n Orders"
     }
   },
-  "solved": 7,
+  "solved": 8,
   "easy": 6,
-  "medium": 1,
+  "medium": 2,
   "hard": 0
 }
