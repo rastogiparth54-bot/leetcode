@@ -50,13 +50,19 @@
     },
     "1308-smallest-string-with-swaps": {
       "difficulty": "Medium",
-      "solvedAt": "2026-12-02T14:27:46.442Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-02T14:27:46.442Z",
       "title": "Smallest String With Swaps"
+    },
+    "4264-first-matching-character-from-both-ends": {
+      "difficulty": "Easy",
+      "solvedAt": "2026-12-04T13:44:36.636Z",
+      "lang": "cpp",
+      "title": "First Matching Character From Both Ends"
     }
   },
-  "solved": 9,
-  "easy": 6,
+  "solved": 10,
+  "easy": 7,
   "medium": 3,
   "hard": 0
 }
