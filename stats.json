@@ -9,13 +9,13 @@
     "0404-sum-of-left-leaves": {
       "difficulty": "Easy",
       "lang": "cpp",
-      "solvedAt": "2026-11-27T14:27:50.630Z",
+      "solvedAt": "2026-12-06T15:09:33.623Z",
       "title": "Sum of Left Leaves"
     },
     "1448-maximum-69-number": {
       "difficulty": "Easy",
       "lang": "cpp",
-      "solvedAt": "2026-11-24T10:04:29.811Z",
+      "solvedAt": "2026-12-07T13:53:47.148Z",
       "title": "Maximum 69 Number"
     },
     "4485-count-dominant-elements": {
@@ -26,8 +26,8 @@
     },
     "0069-sqrtx": {
       "difficulty": "Easy",
-      "solvedAt": "2026-12-05T06:42:22.469Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-05T06:42:22.469Z",
       "title": "Sqrt(x)"
     },
     "3745-maximum-number-of-items-from-sale-ii": {
@@ -59,10 +59,22 @@
       "lang": "cpp",
       "solvedAt": "2026-12-04T13:44:36.636Z",
       "title": "First Matching Character From Both Ends"
+    },
+    "2342-minimum-average-difference": {
+      "difficulty": "Medium",
+      "lang": "cpp",
+      "solvedAt": "2026-12-08T13:12:00.750Z",
+      "title": "Minimum Average Difference"
+    },
+    "2393-match-substring-after-replacement": {
+      "difficulty": "Hard",
+      "solvedAt": "2026-12-09T14:55:18.080Z",
+      "lang": "cpp",
+      "title": "Match Substring After Replacement"
     }
   },
-  "solved": 10,
+  "solved": 12,
   "easy": 7,
-  "medium": 3,
-  "hard": 0
+  "medium": 4,
+  "hard": 1
 }
