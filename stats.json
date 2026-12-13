@@ -80,13 +80,19 @@
     },
     "0104-maximum-depth-of-binary-tree": {
       "difficulty": "Easy",
-      "solvedAt": "2026-12-13T06:55:05.055Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-13T06:55:05.055Z",
       "title": "Maximum Depth of Binary Tree"
+    },
+    "0110-balanced-binary-tree": {
+      "difficulty": "Easy",
+      "solvedAt": "2026-12-13T07:06:49.516Z",
+      "lang": "cpp",
+      "title": "Balanced Binary Tree"
     }
   },
-  "solved": 14,
-  "easy": 9,
+  "solved": 15,
+  "easy": 10,
   "medium": 4,
   "hard": 1
 }
