@@ -12,23 +12,24 @@
 
 class Solution {
 public:
-    int height(TreeNode* root) {
-        if(root == nullptr)
+    int solve(TreeNode* root){
+        if(root==nullptr){
             return 0;
-
-        return 1 + max(height(root->left), height(root->right));
+        }
+        int lh=solve(root->left);
+        if(lh ==-1){
+            return -1;
+        }
+        int rh=solve(root->right);
+        if(rh==-1){
+            return -1;
+        }
+        if(abs(lh-rh)>1){
+            return -1;
+        }
+        return max(lh , rh)+1;
     }
-
     bool isBalanced(TreeNode* root) {
-        if(root == nullptr)
-            return true;
-
-        int left = height(root->left);
-        int right = height(root->right);
-
-        if(abs(left - right) > 1)
-            return false;
-
-        return isBalanced(root->left) && isBalanced(root->right);
+        return solve(root) !=-1;
     }
 };
