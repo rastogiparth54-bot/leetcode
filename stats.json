@@ -110,13 +110,19 @@
     },
     "0100-same-tree": {
       "difficulty": "Easy",
-      "solvedAt": "2026-12-14T10:07:25.758Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-14T10:07:25.758Z",
       "title": "Same Tree"
+    },
+    "0671-second-minimum-node-in-a-binary-tree": {
+      "difficulty": "Easy",
+      "solvedAt": "2026-12-14T10:32:33.876Z",
+      "lang": "cpp",
+      "title": "Second Minimum Node In a Binary Tree"
     }
   },
-  "solved": 19,
-  "easy": 12,
+  "solved": 20,
+  "easy": 13,
   "medium": 6,
   "hard": 1
 }
