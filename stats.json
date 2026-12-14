@@ -98,13 +98,19 @@
     },
     "0111-minimum-depth-of-binary-tree": {
       "difficulty": "Easy",
-      "solvedAt": "2026-12-14T07:18:53.072Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-14T07:18:53.072Z",
       "title": "Minimum Depth of Binary Tree"
+    },
+    "0102-binary-tree-level-order-traversal": {
+      "difficulty": "Medium",
+      "solvedAt": "2026-12-14T08:16:43.156Z",
+      "lang": "cpp",
+      "title": "Binary Tree Level Order Traversal"
     }
   },
-  "solved": 17,
+  "solved": 18,
   "easy": 11,
-  "medium": 5,
+  "medium": 6,
   "hard": 1
 }
