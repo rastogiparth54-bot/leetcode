@@ -104,13 +104,19 @@
     },
     "0102-binary-tree-level-order-traversal": {
       "difficulty": "Medium",
-      "solvedAt": "2026-12-14T08:16:43.156Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-14T08:16:43.156Z",
       "title": "Binary Tree Level Order Traversal"
+    },
+    "0100-same-tree": {
+      "difficulty": "Easy",
+      "solvedAt": "2026-12-14T10:07:25.758Z",
+      "lang": "cpp",
+      "title": "Same Tree"
     }
   },
-  "solved": 18,
-  "easy": 11,
+  "solved": 19,
+  "easy": 12,
   "medium": 6,
   "hard": 1
 }
