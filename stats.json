@@ -86,8 +86,8 @@
     },
     "0110-balanced-binary-tree": {
       "difficulty": "Easy",
-      "solvedAt": "2026-12-14T12:57:10.566Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-14T12:57:10.566Z",
       "title": "Balanced Binary Tree"
     },
     "0893-all-nodes-distance-k-in-binary-tree": {
@@ -125,10 +125,16 @@
       "lang": "cpp",
       "solvedAt": "2026-12-14T11:58:38.949Z",
       "title": "Binary Tree Right Side View"
+    },
+    "0215-kth-largest-element-in-an-array": {
+      "difficulty": "Medium",
+      "solvedAt": "2026-12-15T08:11:45.692Z",
+      "lang": "cpp",
+      "title": "Kth Largest Element in an Array"
     }
   },
-  "solved": 21,
+  "solved": 22,
   "easy": 13,
-  "medium": 7,
+  "medium": 8,
   "hard": 1
 }
