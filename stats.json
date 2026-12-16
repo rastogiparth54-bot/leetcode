@@ -146,13 +146,19 @@
     },
     "0226-invert-binary-tree": {
       "difficulty": "Easy",
-      "solvedAt": "2026-12-16T13:22:53.200Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-16T13:22:53.200Z",
       "title": "Invert Binary Tree"
+    },
+    "0101-symmetric-tree": {
+      "difficulty": "Easy",
+      "solvedAt": "2026-12-16T13:28:43.317Z",
+      "lang": "cpp",
+      "title": "Symmetric Tree"
     }
   },
-  "solved": 25,
-  "easy": 14,
+  "solved": 26,
+  "easy": 15,
   "medium": 10,
   "hard": 1
 }
