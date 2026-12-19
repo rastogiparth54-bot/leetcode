@@ -2,8 +2,8 @@
   "problems": {
     "0001-two-sum": {
       "difficulty": "Easy",
-      "solvedAt": "2026-12-17T14:54:29.946Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-17T14:54:29.946Z",
       "title": "Two Sum"
     },
     "0404-sum-of-left-leaves": {
@@ -155,10 +155,16 @@
       "lang": "cpp",
       "solvedAt": "2026-12-16T13:28:43.317Z",
       "title": "Symmetric Tree"
+    },
+    "2093-check-if-string-is-a-prefix-of-array": {
+      "difficulty": "Easy",
+      "solvedAt": "2026-12-19T12:36:06.933Z",
+      "lang": "cpp",
+      "title": "Check If String Is a Prefix of Array"
     }
   },
-  "solved": 26,
-  "easy": 15,
+  "solved": 27,
+  "easy": 16,
   "medium": 10,
   "hard": 1
 }
