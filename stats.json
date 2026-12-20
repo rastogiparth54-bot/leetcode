@@ -158,13 +158,19 @@
     },
     "2093-check-if-string-is-a-prefix-of-array": {
       "difficulty": "Easy",
-      "solvedAt": "2026-12-19T12:36:06.933Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-19T12:36:06.933Z",
       "title": "Check If String Is a Prefix of Array"
+    },
+    "4510-total-character-score": {
+      "difficulty": "Easy",
+      "solvedAt": "2026-12-20T03:04:45.736Z",
+      "lang": "cpp",
+      "title": "Total Character Score"
     }
   },
-  "solved": 27,
-  "easy": 16,
+  "solved": 28,
+  "easy": 17,
   "medium": 10,
   "hard": 1
 }
