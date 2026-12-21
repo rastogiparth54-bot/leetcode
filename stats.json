@@ -164,13 +164,19 @@
     },
     "4510-total-character-score": {
       "difficulty": "Easy",
-      "solvedAt": "2026-12-20T03:04:45.736Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-20T03:04:45.736Z",
       "title": "Total Character Score"
+    },
+    "2184-check-if-an-original-string-exists-given-two-encoded-strings": {
+      "difficulty": "Hard",
+      "solvedAt": "2026-12-21T13:53:35.005Z",
+      "lang": "cpp",
+      "title": "Check if an Original String Exists Given Two Encoded Strings"
     }
   },
-  "solved": 28,
+  "solved": 29,
   "easy": 17,
   "medium": 10,
-  "hard": 1
+  "hard": 2
 }
