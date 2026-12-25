@@ -182,13 +182,19 @@
     },
     "0319-bulb-switcher": {
       "difficulty": "Medium",
-      "solvedAt": "2026-12-24T13:48:16.422Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-24T13:48:16.422Z",
       "title": "Bulb Switcher"
+    },
+    "0672-bulb-switcher-ii": {
+      "difficulty": "Medium",
+      "solvedAt": "2026-12-25T13:22:02.011Z",
+      "lang": "cpp",
+      "title": "Bulb Switcher II"
     }
   },
-  "solved": 31,
+  "solved": 32,
   "easy": 18,
-  "medium": 11,
+  "medium": 12,
   "hard": 2
 }
