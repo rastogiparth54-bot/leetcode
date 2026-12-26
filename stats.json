@@ -188,13 +188,19 @@
     },
     "0672-bulb-switcher-ii": {
       "difficulty": "Medium",
-      "solvedAt": "2026-12-25T13:22:02.011Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-25T13:22:02.011Z",
       "title": "Bulb Switcher II"
+    },
+    "4212-toggle-light-bulbs": {
+      "difficulty": "Easy",
+      "solvedAt": "2026-12-26T12:57:28.227Z",
+      "lang": "cpp",
+      "title": "Toggle Light Bulbs"
     }
   },
-  "solved": 32,
-  "easy": 18,
+  "solved": 33,
+  "easy": 19,
   "medium": 12,
   "hard": 2
 }
