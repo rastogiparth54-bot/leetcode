@@ -2,8 +2,8 @@
   "problems": {
     "0001-two-sum": {
       "difficulty": "Easy",
+      "solvedAt": "2026-12-29T13:30:09.763Z",
       "lang": "cpp",
-      "solvedAt": "2026-12-23T14:53:33.009Z",
       "title": "Two Sum"
     },
     "0404-sum-of-left-leaves": {
@@ -200,13 +200,19 @@
     },
     "4516-maximum-reachable-level": {
       "difficulty": "Easy",
-      "solvedAt": "2026-12-27T02:59:23.765Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-27T02:59:23.765Z",
       "title": "Maximum Reachable Level"
+    },
+    "4330-minimum-lights-to-illuminate-a-road": {
+      "difficulty": "Medium",
+      "lang": "cpp",
+      "solvedAt": "2026-12-28T13:29:57.660Z",
+      "title": "Minimum Lights to Illuminate a Road"
     }
   },
-  "solved": 34,
+  "solved": 35,
   "easy": 20,
-  "medium": 12,
+  "medium": 13,
   "hard": 2
 }
