@@ -2,8 +2,8 @@
   "problems": {
     "0001-two-sum": {
       "difficulty": "Easy",
-      "solvedAt": "2026-12-31T09:18:01.024Z",
       "lang": "cpp",
+      "solvedAt": "2026-12-31T09:18:01.024Z",
       "title": "Two Sum"
     },
     "0404-sum-of-left-leaves": {
@@ -209,10 +209,16 @@
       "lang": "cpp",
       "solvedAt": "2026-12-28T13:29:57.660Z",
       "title": "Minimum Lights to Illuminate a Road"
+    },
+    "0108-convert-sorted-array-to-binary-search-tree": {
+      "difficulty": "Easy",
+      "solvedAt": "2027-01-01T13:26:11.264Z",
+      "lang": "cpp",
+      "title": "Convert Sorted Array to Binary Search Tree"
     }
   },
-  "solved": 35,
-  "easy": 20,
+  "solved": 36,
+  "easy": 21,
   "medium": 13,
   "hard": 2
 }
